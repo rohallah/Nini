@@ -1,0 +1,6 @@
+{
+  "name": "خواب‌یار نوزاد",
+  "description": "اپلیکیشن پخش لالایی و صداهای آرام‌بخش خواب نوزاد با قابلیت پخش آنلاین، دانلود آفلاین و تایمر هوشمند خواب",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
