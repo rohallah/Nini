@@ -60,4 +60,7 @@
     <string name="cd_download">دانلود فایل صوتی</string>
     <string name="cd_sleep_timer">تایمر خواب</string>
     <string name="cd_back">بازگشت</string>
+    <string name="telegram_group_url" translatable="false">https://t.me/+5qcY-ZADtvo2NzNk</string>
+    <string name="cd_telegram_group">عضویت در گروه تلگرام خواب‌یار نوزاد</string>
+    <string name="telegram_open_error">امکان باز کردن تلگرام وجود ندارد</string>
 </resources>
